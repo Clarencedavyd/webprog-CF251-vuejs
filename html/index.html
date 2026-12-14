@@ -1,1 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>v-for Images - Vue.js</title>
+  <link rel="stylesheet" href="css/vfor.css">
+</head>
+<body>
+  <div id="app">
+    <h1>Picture Gallery</h1>
+    <div class="gallery">
+      <figure v-for="photo in photos" :key="photo.id">
+        <img :src="photo.src" :alt="photo.caption">
+        <figcaption>{{ photo.caption }}</figcaption>
+      </figure>
+    </div>
+  </div>
 
+  <script src="https://unpkg.com/vue@3.5.13/dist/vue.global.prod.js"></script>
+  <script src="js/vfor.js"></script>
+</body>
+</html>
